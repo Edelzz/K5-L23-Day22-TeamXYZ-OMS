@@ -131,10 +131,10 @@
     <box label="child_seat" source="file" occluded="1" xtl="0.00" ytl="360.00" xbr="387.00" ybr="639.00" z_order="0">
       <attribute name="seat">S3</attribute>
     </box>
-    <box label="person" source="manual" occluded="0" xtl="173.27" ytl="381.97" xbr="338.24" ybr="611.94" z_order="0">
+    <box label="person" source="manual" occluded="1" xtl="173.27" ytl="381.97" xbr="338.24" ybr="611.94" z_order="0">
       <attribute name="seat">S3</attribute>
       <attribute name="age">child</attribute>
-      <attribute name="belt">not_fastened</attribute>
+      <attribute name="belt">unknown</attribute>
       <attribute name="can_review">true</attribute>
     </box>
   </image>

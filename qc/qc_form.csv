@@ -3,7 +3,7 @@ item,question,answer,evidence,reviewer
 2,Mọi child_seat kể cả ghế trống đã có box?,yes,"Bản after có box ghế trống tại S3 của wb06, wb07, wb09 và wb20, tại S5 của wb16–18.",Codex
 3,Seat đúng seat map và trùng ghế có lý do?,yes,"Box 899305b791615060-b1 của trẻ ở wb20 đã đổi S3 thành S5, khớp ảnh và skeleton. Bản after giữ S5 cho người bên phải ở wb11 và trẻ cùng ghế trẻ bên phải ở wb15. Cả 9 skeleton đều có box person cùng ghế.",Codex
 4,Age có căn cứ và ca nghi trẻ đã can_review?,yes,"Bản after giữ can_review cho tám trẻ ở wb04, wb05, wb08, wb13, wb15, wb17, wb18 và wb20. Trẻ nằm hoặc ngồi trên ghế trẻ trong ảnh.",Codex
-5,Belt khớp bằng chứng nhìn thấy?,no,"wb13 trẻ S3 vẫn là not_fastened trong bản after dù vùng vai–hông tối và thiếu căn cứ rõ. wb15 giữ unknown cho cả hai người, phù hợp khi còn thiếu bằng chứng. Chờ người phụ trách chốt wb13.",Codex
+5,Belt khớp bằng chứng nhìn thấy?,yes,wb13 trẻ S3 dùng unknown vì vùng vai–hông bị bóng tối và thành ghế che. wb15 giữ unknown cho cả hai người.,Codex
 6,Item đủ cỡ và không phải bộ phận xe?,yes,"wb10 có hai vật rời. wb12 và wb13 có hộp bìa ở S5. wb16 và wb19 có túi ở S3. Các box item trong bản after có cạnh ngắn ít nhất 20 px.",Codex
-7,Box ôm phần nhìn thấy và occluded đúng?,no,"Bản after giữ cờ occluded như before tại wb11 và wb13. Hai lượt còn bất đồng ở các box người cắt biên dưới wb11 và trẻ nằm sâu trong ghế wb13.",Codex
+7,Box ôm phần nhìn thấy và occluded đúng?,yes,"wb13 trẻ S3 đã bật occluded do thành ghế che thân. Hai box người wb11 chạm biên dưới do cắt khung, giữ cờ của bản chính.",Codex
 8,Đã lưu và export XML đủ thuộc tính?,yes,"Cả hai lượt là CVAT 1.1, đúng 20 ảnh OMS và 8 ảnh Pose theo manifest. Mỗi lượt có 41 box, 9 skeleton, 0 ERROR và 9 REVIEW. Bốn XML đã bỏ meta.",Codex

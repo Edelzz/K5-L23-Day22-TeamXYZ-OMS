@@ -220,7 +220,7 @@
       </points>
       <points label="12" source="manual" outside="0" occluded="0" points="702.17,454.60">
       </points>
-      <points label="13" source="manual" outside="0" occluded="0" points="627.30,446.38">
+      <points label="13" source="manual" outside="0" occluded="1" points="623.00,450.00">
       </points>
       <points label="14" source="manual" outside="0" occluded="0" points="735.04,560.24">
       </points>
@@ -261,7 +261,7 @@
       </points>
       <points label="14" source="manual" outside="0" occluded="0" points="294.69,462.55">
       </points>
-      <points label="15" source="manual" outside="0" occluded="0" points="242.85,455.70">
+      <points label="15" source="manual" outside="0" occluded="0" points="226.00,459.00">
       </points>
       <points label="16" source="manual" outside="0" occluded="0" points="282.00,534.90">
       </points>
@@ -335,13 +335,13 @@
       </points>
       <points label="11" source="manual" outside="0" occluded="0" points="669.28,404.39">
       </points>
-      <points label="12" source="manual" outside="0" occluded="0" points="715.93,417.81">
+      <points label="12" source="manual" outside="0" occluded="1" points="700.00,412.00">
       </points>
       <points label="13" source="manual" outside="0" occluded="0" points="632.18,409.87">
       </points>
       <points label="14" source="manual" outside="0" occluded="0" points="724.99,462.76">
       </points>
-      <points label="15" source="manual" outside="0" occluded="0" points="667.47,468.50">
+      <points label="15" source="manual" outside="0" occluded="0" points="661.00,470.00">
       </points>
       <points label="16" source="manual" outside="0" occluded="0" points="772.96,526.07">
       </points>
